@@ -10,11 +10,11 @@ public class Esercizio3 : MonoBehaviour
 
     void Start()
     {
-        if (a %2 == 0)
+        if (a %2 == 0)   //condizione da verificare e dentro le graffe soluzione
         {
             Debug.Log("Il numero è pari");
         }
-        else
+        else    //condizione alternativa se la prima non si risolve
         {
             Debug.Log("Il numero è dispari");
         }
